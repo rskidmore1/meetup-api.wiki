@@ -49,3 +49,5 @@ blog_list:
     # controller class, you can skip the '::method_name' part:
     # controller: App\Controller\BlogController
 ```
+
+Source: https://symfony.com/doc/current/routing.html
